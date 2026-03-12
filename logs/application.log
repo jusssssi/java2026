@@ -1,0 +1,99 @@
+2026-03-12 09:41:37.680 [http-nio-8080-exec-6] INFO  com.example.demo_lab2_2.dao.PhoneBookDAO - Таблица phone_entries проверена/создана
+2026-03-12 09:41:37.718 [http-nio-8080-exec-6] INFO  com.example.demo_lab2_2.controller.PhoneBookServlet - 🚀 PhoneBookServlet инициализирован
+2026-03-12 09:41:37.722 [http-nio-8080-exec-6] INFO  com.example.demo_lab2_2.controller.PhoneBookServlet - GET запрос с action: null
+2026-03-12 09:41:37.722 [http-nio-8080-exec-6] DEBUG com.example.demo_lab2_2.dao.PhoneBookDAO - getAllEntries: Получение всех записей из БД
+2026-03-12 09:41:37.762 [http-nio-8080-exec-6] INFO  com.example.demo_lab2_2.dao.PhoneBookDAO - getAllEntries: Получено 4 записей из БД
+2026-03-12 09:41:37.763 [http-nio-8080-exec-6] DEBUG com.example.demo_lab2_2.controller.PhoneBookServlet - Отображение списка из 4 записей
+2026-03-12 09:42:11.512 [http-nio-8080-exec-1] INFO  com.example.demo_lab2_2.HelloServlet - 📥 Получен GET запрос на /hello
+2026-03-12 09:42:11.514 [http-nio-8080-exec-1] INFO  com.example.demo_lab2_2.HelloServlet - Результат: 5 * 2 = 10
+2026-03-12 09:48:26.148 [http-nio-8080-exec-8] INFO  com.example.demo_lab2_2.controller.PhoneBookServlet - GET запрос с action: null
+2026-03-12 09:48:26.149 [http-nio-8080-exec-8] DEBUG com.example.demo_lab2_2.dao.PhoneBookDAO - getAllEntries: Получение всех записей из БД
+2026-03-12 09:48:26.166 [http-nio-8080-exec-8] INFO  com.example.demo_lab2_2.dao.PhoneBookDAO - getAllEntries: Получено 4 записей из БД
+2026-03-12 09:48:26.168 [http-nio-8080-exec-8] DEBUG com.example.demo_lab2_2.controller.PhoneBookServlet - Отображение списка из 4 записей
+2026-03-12 09:48:35.499 [http-nio-8080-exec-10] INFO  com.example.demo_lab2_2.controller.PhoneBookServlet - GET запрос с action: null
+2026-03-12 09:48:35.499 [http-nio-8080-exec-10] DEBUG com.example.demo_lab2_2.dao.PhoneBookDAO - getAllEntries: Получение всех записей из БД
+2026-03-12 09:48:35.515 [http-nio-8080-exec-10] INFO  com.example.demo_lab2_2.dao.PhoneBookDAO - getAllEntries: Получено 4 записей из БД
+2026-03-12 09:48:35.516 [http-nio-8080-exec-10] DEBUG com.example.demo_lab2_2.controller.PhoneBookServlet - Отображение списка из 4 записей
+2026-03-12 09:48:36.895 [http-nio-8080-exec-1] INFO  com.example.demo_lab2_2.controller.PhoneBookServlet - GET запрос с action: null
+2026-03-12 09:48:36.896 [http-nio-8080-exec-1] DEBUG com.example.demo_lab2_2.dao.PhoneBookDAO - getAllEntries: Получение всех записей из БД
+2026-03-12 09:48:36.908 [http-nio-8080-exec-1] INFO  com.example.demo_lab2_2.dao.PhoneBookDAO - getAllEntries: Получено 4 записей из БД
+2026-03-12 09:48:36.909 [http-nio-8080-exec-1] DEBUG com.example.demo_lab2_2.controller.PhoneBookServlet - Отображение списка из 4 записей
+2026-03-12 09:49:40.743 [http-nio-8080-exec-4] INFO  com.example.demo_lab2_2.controller.PhoneBookServlet - POST запрос с action: add
+2026-03-12 09:49:40.743 [http-nio-8080-exec-4] INFO  com.example.demo_lab2_2.controller.PhoneBookServlet - Добавление записи: Петров - +375441234567
+2026-03-12 09:49:40.744 [http-nio-8080-exec-4] INFO  com.example.demo_lab2_2.dao.PhoneBookDAO - addPhoneEntry: Добавление записи: Петров +375441234567
+2026-03-12 09:49:40.796 [http-nio-8080-exec-4] INFO  com.example.demo_lab2_2.dao.PhoneBookDAO - addPhoneEntry: Запись успешно добавлена с ID: 5
+2026-03-12 09:49:40.798 [http-nio-8080-exec-4] INFO  com.example.demo_lab2_2.controller.PhoneBookServlet - Запись добавлена с ID: 5
+2026-03-12 09:49:40.807 [http-nio-8080-exec-5] INFO  com.example.demo_lab2_2.controller.PhoneBookServlet - GET запрос с action: null
+2026-03-12 09:49:40.808 [http-nio-8080-exec-5] DEBUG com.example.demo_lab2_2.dao.PhoneBookDAO - getAllEntries: Получение всех записей из БД
+2026-03-12 09:49:40.817 [http-nio-8080-exec-5] INFO  com.example.demo_lab2_2.dao.PhoneBookDAO - getAllEntries: Получено 5 записей из БД
+2026-03-12 09:49:40.818 [http-nio-8080-exec-5] DEBUG com.example.demo_lab2_2.controller.PhoneBookServlet - Отображение списка из 5 записей
+2026-03-12 09:49:56.796 [main] INFO  com.example.demo_lab2_2.controller.PhoneBookServlet - 🛑 PhoneBookServlet остановлен
+2026-03-12 09:50:24.790 [http-nio-8080-exec-6] INFO  com.example.demo_lab2_2.dao.PhoneBookDAO - Таблица phone_entries проверена/создана
+2026-03-12 09:50:24.818 [http-nio-8080-exec-6] INFO  com.example.demo_lab2_2.controller.PhoneBookServlet - 🚀 PhoneBookServlet инициализирован
+2026-03-12 09:50:24.823 [http-nio-8080-exec-6] INFO  com.example.demo_lab2_2.controller.PhoneBookServlet - GET запрос с action: null
+2026-03-12 09:50:24.823 [http-nio-8080-exec-6] DEBUG com.example.demo_lab2_2.dao.PhoneBookDAO - getAllEntries: Получение всех записей из БД
+2026-03-12 09:50:24.864 [http-nio-8080-exec-6] INFO  com.example.demo_lab2_2.dao.PhoneBookDAO - getAllEntries: Получено 5 записей из БД
+2026-03-12 09:50:24.866 [http-nio-8080-exec-6] DEBUG com.example.demo_lab2_2.controller.PhoneBookServlet - Отображение списка из 5 записей
+2026-03-12 10:05:29.637 [main] INFO  com.example.demo_lab2_2.controller.PhoneBookServlet - 🛑 PhoneBookServlet остановлен
+2026-03-12 10:05:56.717 [http-nio-8080-exec-5] INFO  com.example.demo_lab2_2.HelloServlet - 📥 Получен GET запрос на /hello
+2026-03-12 10:05:56.747 [http-nio-8080-exec-5] INFO  com.example.demo_lab2_2.HelloServlet - Результат: 4 * 2 = 8
+2026-03-12 10:06:01.649 [http-nio-8080-exec-7] INFO  com.example.demo_lab2_2.dao.PhoneBookDAO - Таблица phone_entries проверена/создана
+2026-03-12 10:06:01.663 [http-nio-8080-exec-7] INFO  com.example.demo_lab2_2.controller.PhoneBookServlet - 🚀 PhoneBookServlet инициализирован
+2026-03-12 10:06:01.663 [http-nio-8080-exec-7] INFO  com.example.demo_lab2_2.controller.PhoneBookServlet - GET запрос с action: null
+2026-03-12 10:06:01.664 [http-nio-8080-exec-7] DEBUG com.example.demo_lab2_2.dao.PhoneBookDAO - getAllEntries: Получение всех записей из БД
+2026-03-12 10:06:01.725 [http-nio-8080-exec-7] INFO  com.example.demo_lab2_2.dao.PhoneBookDAO - getAllEntries: Получено 5 записей из БД
+2026-03-12 10:06:01.726 [http-nio-8080-exec-7] DEBUG com.example.demo_lab2_2.controller.PhoneBookServlet - Отображение списка из 5 записей
+2026-03-12 10:06:08.033 [http-nio-8080-exec-10] INFO  com.example.demo_lab2_2.controller.FrontController - FrontController: получен запрос, action=showRegister
+2026-03-12 10:06:08.041 [http-nio-8080-exec-10] DEBUG com.example.demo_lab2_2.controller.commands.CommandFactory - Получение команды для action: showRegister
+2026-03-12 10:06:08.044 [http-nio-8080-exec-10] INFO  com.example.demo_lab2_2.controller.commands.ShowRegisterCommand - Показ формы регистрации
+2026-03-12 10:07:01.907 [http-nio-8080-exec-2] INFO  com.example.demo_lab2_2.controller.FrontController - FrontController: получен запрос, action=register
+2026-03-12 10:07:01.908 [http-nio-8080-exec-2] DEBUG com.example.demo_lab2_2.controller.commands.CommandFactory - Получение команды для action: register
+2026-03-12 10:07:02.063 [http-nio-8080-exec-2] ERROR com.example.demo_lab2_2.model.UserDAO - Ошибка при создании таблицы users: Access denied for user 'root'@'localhost' (using password: YES)
+2026-03-12 10:07:02.085 [http-nio-8080-exec-2] INFO  com.example.demo_lab2_2.controller.commands.RegisterCommand - Обработка регистрации нового пользователя
+2026-03-12 10:07:02.087 [http-nio-8080-exec-2] DEBUG com.example.demo_lab2_2.model.UserDAO - findByUsername: Поиск пользователя: jusssss_i
+2026-03-12 10:07:02.106 [http-nio-8080-exec-2] ERROR com.example.demo_lab2_2.model.UserDAO - findByUsername: Ошибка при поиске пользователя: Access denied for user 'root'@'localhost' (using password: YES)
+2026-03-12 10:07:02.107 [http-nio-8080-exec-2] DEBUG com.example.demo_lab2_2.model.UserDAO - findByEmail: Поиск по email: ula93620@gmail.com
+2026-03-12 10:07:02.129 [http-nio-8080-exec-2] ERROR com.example.demo_lab2_2.model.UserDAO - findByEmail: Ошибка при поиске по email: Access denied for user 'root'@'localhost' (using password: YES)
+2026-03-12 10:07:02.139 [http-nio-8080-exec-2] INFO  com.example.demo_lab2_2.model.UserDAO - createUser: Создание пользователя: jusssss_i
+2026-03-12 10:07:02.160 [http-nio-8080-exec-2] ERROR com.example.demo_lab2_2.model.UserDAO - createUser: Ошибка при создании пользователя: Access denied for user 'root'@'localhost' (using password: YES)
+2026-03-12 10:13:31.842 [main] INFO  com.example.demo_lab2_2.controller.PhoneBookServlet - 🛑 PhoneBookServlet остановлен
+2026-03-12 10:14:08.843 [http-nio-8080-exec-4] INFO  com.example.demo_lab2_2.controller.FrontController - FrontController: получен запрос, action=showRegister
+2026-03-12 10:14:08.874 [http-nio-8080-exec-4] DEBUG com.example.demo_lab2_2.controller.commands.CommandFactory - Получение команды для action: showRegister
+2026-03-12 10:14:08.877 [http-nio-8080-exec-4] INFO  com.example.demo_lab2_2.controller.commands.ShowRegisterCommand - Показ формы регистрации
+2026-03-12 10:14:26.236 [http-nio-8080-exec-8] INFO  com.example.demo_lab2_2.controller.FrontController - FrontController: получен запрос, action=register
+2026-03-12 10:14:26.237 [http-nio-8080-exec-8] DEBUG com.example.demo_lab2_2.controller.commands.CommandFactory - Получение команды для action: register
+2026-03-12 10:14:26.974 [http-nio-8080-exec-8] INFO  com.example.demo_lab2_2.model.UserDAO - Таблица users проверена/создана
+2026-03-12 10:14:26.986 [http-nio-8080-exec-8] INFO  com.example.demo_lab2_2.controller.commands.RegisterCommand - Обработка регистрации нового пользователя
+2026-03-12 10:14:26.988 [http-nio-8080-exec-8] DEBUG com.example.demo_lab2_2.model.UserDAO - findByUsername: Поиск пользователя: jusssss_i
+2026-03-12 10:14:27.065 [http-nio-8080-exec-8] DEBUG com.example.demo_lab2_2.model.UserDAO - findByEmail: Поиск по email: ula93620@gmail.com
+2026-03-12 10:14:27.082 [http-nio-8080-exec-8] INFO  com.example.demo_lab2_2.model.UserDAO - createUser: Создание пользователя: jusssss_i
+2026-03-12 10:14:27.100 [http-nio-8080-exec-8] INFO  com.example.demo_lab2_2.model.UserDAO - createUser: Пользователь создан с ID: 1
+2026-03-12 10:14:27.101 [http-nio-8080-exec-8] INFO  com.example.demo_lab2_2.controller.commands.RegisterCommand - Пользователь jusssss_i успешно зарегистрирован
+2026-03-12 10:14:40.063 [http-nio-8080-exec-5] INFO  com.example.demo_lab2_2.controller.FrontController - FrontController: получен запрос, action=logout
+2026-03-12 10:14:40.064 [http-nio-8080-exec-5] DEBUG com.example.demo_lab2_2.controller.commands.CommandFactory - Получение команды для action: logout
+2026-03-12 10:14:40.070 [http-nio-8080-exec-5] INFO  com.example.demo_lab2_2.controller.commands.LogoutCommand - Выход пользователя: jusssss_i
+2026-03-12 10:14:43.508 [http-nio-8080-exec-9] INFO  com.example.demo_lab2_2.controller.FrontController - FrontController: получен запрос, action=showLogin
+2026-03-12 10:14:43.509 [http-nio-8080-exec-9] DEBUG com.example.demo_lab2_2.controller.commands.CommandFactory - Получение команды для action: showLogin
+2026-03-12 10:14:43.513 [http-nio-8080-exec-9] INFO  com.example.demo_lab2_2.controller.commands.ShowLoginCommand - Показ формы входа
+2026-03-12 10:14:56.318 [http-nio-8080-exec-2] INFO  com.example.demo_lab2_2.controller.FrontController - FrontController: получен запрос, action=login
+2026-03-12 10:14:56.318 [http-nio-8080-exec-2] DEBUG com.example.demo_lab2_2.controller.commands.CommandFactory - Получение команды для action: login
+2026-03-12 10:14:56.324 [http-nio-8080-exec-2] INFO  com.example.demo_lab2_2.controller.commands.LoginCommand - Обработка входа пользователя
+2026-03-12 10:14:56.325 [http-nio-8080-exec-2] DEBUG com.example.demo_lab2_2.model.UserDAO - findByUsername: Поиск пользователя: jusssss_i
+2026-03-12 10:14:56.345 [http-nio-8080-exec-2] INFO  com.example.demo_lab2_2.controller.commands.LoginCommand - Пользователь jusssss_i успешно вошел
+2026-03-12 10:19:29.202 [http-nio-8080-exec-8] INFO  com.example.demo_lab2_2.controller.FrontController - FrontController: получен запрос, action=logout
+2026-03-12 10:19:29.202 [http-nio-8080-exec-8] DEBUG com.example.demo_lab2_2.controller.commands.CommandFactory - Получение команды для action: logout
+2026-03-12 10:19:29.203 [http-nio-8080-exec-8] INFO  com.example.demo_lab2_2.controller.commands.LogoutCommand - Выход пользователя: jusssss_i
+2026-03-12 10:19:30.546 [http-nio-8080-exec-5] INFO  com.example.demo_lab2_2.controller.FrontController - FrontController: получен запрос, action=showRegister
+2026-03-12 10:19:30.546 [http-nio-8080-exec-5] DEBUG com.example.demo_lab2_2.controller.commands.CommandFactory - Получение команды для action: showRegister
+2026-03-12 10:19:30.547 [http-nio-8080-exec-5] INFO  com.example.demo_lab2_2.controller.commands.ShowRegisterCommand - Показ формы регистрации
+2026-03-12 10:22:02.402 [http-nio-8080-exec-1] INFO  com.example.demo_lab2_2.controller.FrontController - FrontController: получен запрос, action=register
+2026-03-12 10:22:02.403 [http-nio-8080-exec-1] DEBUG com.example.demo_lab2_2.controller.commands.CommandFactory - Получение команды для action: register
+2026-03-12 10:22:02.403 [http-nio-8080-exec-1] INFO  com.example.demo_lab2_2.controller.commands.RegisterCommand - Обработка регистрации нового пользователя
+2026-03-12 10:22:02.405 [http-nio-8080-exec-1] DEBUG com.example.demo_lab2_2.model.UserDAO - findByUsername: Поиск пользователя: бобик
+2026-03-12 10:22:02.424 [http-nio-8080-exec-1] DEBUG com.example.demo_lab2_2.model.UserDAO - findByEmail: Поиск по email: ivan34567@gmail.com
+2026-03-12 10:22:02.441 [http-nio-8080-exec-1] INFO  com.example.demo_lab2_2.model.UserDAO - createUser: Создание пользователя: бобик
+2026-03-12 10:22:02.461 [http-nio-8080-exec-1] INFO  com.example.demo_lab2_2.model.UserDAO - createUser: Пользователь создан с ID: 2
+2026-03-12 10:22:02.462 [http-nio-8080-exec-1] INFO  com.example.demo_lab2_2.controller.commands.RegisterCommand - Пользователь бобик успешно зарегистрирован
+2026-03-12 10:22:07.841 [http-nio-8080-exec-3] INFO  com.example.demo_lab2_2.controller.FrontController - FrontController: получен запрос, action=logout
+2026-03-12 10:22:07.841 [http-nio-8080-exec-3] DEBUG com.example.demo_lab2_2.controller.commands.CommandFactory - Получение команды для action: logout
+2026-03-12 10:22:07.841 [http-nio-8080-exec-3] INFO  com.example.demo_lab2_2.controller.commands.LogoutCommand - Выход пользователя: бобик

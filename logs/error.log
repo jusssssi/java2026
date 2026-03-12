@@ -1,0 +1,4 @@
+2026-03-12 10:07:02.063 [http-nio-8080-exec-2] ERROR com.example.demo_lab2_2.model.UserDAO - Ошибка при создании таблицы users: Access denied for user 'root'@'localhost' (using password: YES)
+2026-03-12 10:07:02.106 [http-nio-8080-exec-2] ERROR com.example.demo_lab2_2.model.UserDAO - findByUsername: Ошибка при поиске пользователя: Access denied for user 'root'@'localhost' (using password: YES)
+2026-03-12 10:07:02.129 [http-nio-8080-exec-2] ERROR com.example.demo_lab2_2.model.UserDAO - findByEmail: Ошибка при поиске по email: Access denied for user 'root'@'localhost' (using password: YES)
+2026-03-12 10:07:02.160 [http-nio-8080-exec-2] ERROR com.example.demo_lab2_2.model.UserDAO - createUser: Ошибка при создании пользователя: Access denied for user 'root'@'localhost' (using password: YES)
