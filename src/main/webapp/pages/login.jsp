@@ -19,9 +19,29 @@
     <div class="form-container" style="max-width: 400px; margin: 0 auto;">
         <h2>Вход</h2>
 
+        <!-- БЛОК ДЛЯ СООБЩЕНИЙ (ДОБАВИТЬ ЭТОТ КОД) -->
+        <% if (request.getAttribute("message") != null) { %>
+        <div class="message success">
+            <%= request.getAttribute("message") %>
+        </div>
+        <% } %>
+
         <% if (request.getAttribute("error") != null) { %>
         <div class="message error">
             <%= request.getAttribute("error") %>
+        </div>
+        <% } %>
+        <% if (request.getAttribute("verificationRequired") != null && (Boolean)request.getAttribute("verificationRequired")) { %>
+        <div class="message info" style="background: #fff3cd; border-color: #ffc107;">
+            <p><strong>📧 Email не подтвержден!</strong></p>
+            <p>Нажмите кнопку ниже, чтобы получить новое письмо с подтверждением.</p>
+            <form action="${pageContext.request.contextPath}/auth/resendVerification" method="post" style="margin-top: 10px;">
+                <input type="hidden" name="email" value="<%= request.getAttribute("userEmail") %>">
+                <input type="hidden" name="username" value="<%= request.getAttribute("userUsername") %>">
+                <button type="submit" class="btn btn-warning" style="background: #ffc107; color: #333;">
+                    📧 Отправить письмо повторно
+                </button>
+            </form>
         </div>
         <% } %>
 
@@ -50,5 +70,18 @@
 </div>
 
 <script src="${pageContext.request.contextPath}/js/script.js"></script>
+<style>
+    .btn-warning {
+        background: #ffc107;
+        color: #333;
+        border: none;
+        padding: 8px 16px;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+    .btn-warning:hover {
+        background: #e0a800;
+    }
+</style>
 </body>
 </html>

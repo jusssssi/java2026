@@ -7,11 +7,75 @@
 
     <display-name>demo_lab2_2</display-name>
 
+    <!-- ===== ПАРАМЕТРЫ ПУЛА СОЕДИНЕНИЙ ===== -->
+    <context-param>
+        <param-name>db.url</param-name>
+        <param-value>jdbc:mysql://localhost:3306/userbook_db?useSSL=false&amp;serverTimezone=UTC&amp;allowPublicKeyRetrieval=true</param-value>
+    </context-param>
+
+    <context-param>
+        <param-name>db.user</param-name>
+        <param-value>root</param-value>
+    </context-param>
+
+    <context-param>
+        <param-name>db.password</param-name>
+        <param-value>cxpvS10_</param-value>
+    </context-param>
+
+    <context-param>
+        <param-name>db.maxPoolSize</param-name>
+        <param-value>10</param-value>
+    </context-param>
+
+    <context-param>
+        <param-name>db.initialPoolSize</param-name>
+        <param-value>5</param-value>
+    </context-param>
+
     <welcome-file-list>
         <welcome-file>index.jsp</welcome-file>
     </welcome-file-list>
 
-    <!-- Настройка страниц ошибок -->
+    <!-- ===== ФИЛЬТРЫ ===== -->
+
+    <filter>
+        <filter-name>EncodingFilter</filter-name>
+        <filter-class>com.example.demo_lab2_2.filter.EncodingFilter</filter-class>
+    </filter>
+    <filter-mapping>
+        <filter-name>EncodingFilter</filter-name>
+        <url-pattern>/*</url-pattern>
+    </filter-mapping>
+
+    <filter>
+        <filter-name>LoggingFilter</filter-name>
+        <filter-class>com.example.demo_lab2_2.filter.LoggingFilter</filter-class>
+    </filter>
+    <filter-mapping>
+        <filter-name>LoggingFilter</filter-name>
+        <url-pattern>/*</url-pattern>
+    </filter-mapping>
+
+    <filter>
+        <filter-name>XSSFilter</filter-name>
+        <filter-class>com.example.demo_lab2_2.filter.XSSFilter</filter-class>
+    </filter>
+    <filter-mapping>
+        <filter-name>XSSFilter</filter-name>
+        <url-pattern>/*</url-pattern>
+    </filter-mapping>
+
+    <filter>
+        <filter-name>SecurityFilter</filter-name>
+        <filter-class>com.example.demo_lab2_2.filter.SecurityFilter</filter-class>
+    </filter>
+    <filter-mapping>
+        <filter-name>SecurityFilter</filter-name>
+        <url-pattern>/auth/*</url-pattern>
+    </filter-mapping>
+
+    <!-- ===== СТРАНИЦЫ ОШИБОК ===== -->
     <error-page>
         <error-code>404</error-code>
         <location>/pages/error/404.jsp</location>
@@ -20,11 +84,6 @@
     <error-page>
         <error-code>500</error-code>
         <location>/pages/error/500.jsp</location>
-    </error-page>
-
-    <error-page>
-        <exception-type>java.lang.Exception</exception-type>
-        <location>/pages/error/general.jsp</location>
     </error-page>
 
     <error-page>
